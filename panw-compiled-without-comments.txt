@@ -1,4 +1,4 @@
-# List compiled on 2026-10-23 14:29:58 UTC
+# List compiled on 2026-11-27 19:04:11 UTC
 *-prod.do.dsp.mp.microsoft.com/
 *.*.fna.fbcdn.net/
 *.*.prod.zpath.net/
@@ -283,6 +283,7 @@ open.spotifycdn.com/
 openapi.starbucks.com/
 oscdn.apple.com/
 osrecovery.apple.com/
+pancake.apple.com/
 pickasso.spotifycdn.com/
 pl.scdn.co/
 platformdl.adobe.com/

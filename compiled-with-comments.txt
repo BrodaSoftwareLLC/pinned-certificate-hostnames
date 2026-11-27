@@ -1,4 +1,4 @@
-# List compiled on 2026-10-23 14:29:58 UTC
+# List compiled on 2026-11-27 19:04:11 UTC
 # aviation
 ## american-airlines
 ### American Airlines - 2024-02-07
@@ -423,6 +423,12 @@ sylvan.apple.com
 ### certificate-checks
 #### Apple Certificate Checks - 2026-06-16
 ocsp2.apple.com
+
+# vendors
+## apple
+### home-sharing
+#### Home Sharing - 2026-11-27
+pancake.apple.com
 
 # vendors
 ## apple

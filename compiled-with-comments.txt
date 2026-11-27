@@ -1,4 +1,4 @@
-# List compiled on 2026-11-27 19:04:11 UTC
+# List compiled on 2026-11-27 20:00:05 UTC
 # aviation
 ## american-airlines
 ### American Airlines - 2024-02-07
@@ -435,6 +435,12 @@ pancake.apple.com
 ### icloud
 #### iCloud - 2025-01-02
 attester.gateway.icloud.com
+
+# vendors
+## apple
+### location-services
+#### Location Services - 2026-11-27
+gs-loc.apple.com
 
 # vendors
 ## apple
